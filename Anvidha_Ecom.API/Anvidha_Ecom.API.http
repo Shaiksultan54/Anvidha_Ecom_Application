@@ -1,0 +1,6 @@
+@Anvidha_Ecom.API_HostAddress = http://localhost:5023
+
+GET {{Anvidha_Ecom.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

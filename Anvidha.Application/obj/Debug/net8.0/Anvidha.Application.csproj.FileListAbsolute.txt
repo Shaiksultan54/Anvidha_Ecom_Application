@@ -1,0 +1,15 @@
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\bin\Debug\net8.0\Anvidha.Application.deps.json
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\bin\Debug\net8.0\Anvidha.Application.dll
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\bin\Debug\net8.0\Anvidha.Application.pdb
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\bin\Debug\net8.0\Anvidha.Domain.dll
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\bin\Debug\net8.0\Anvidha.Domain.pdb
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\Anvidha.Application.csproj.AssemblyReference.cache
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\Anvidha.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\Anvidha.Application.AssemblyInfoInputs.cache
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\Anvidha.Application.AssemblyInfo.cs
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\Anvidha.Application.csproj.CoreCompileInputs.cache
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\Anvidha..32F520AA.Up2Date
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\Anvidha.Application.dll
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\refint\Anvidha.Application.dll
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\Anvidha.Application.pdb
+D:\Lavan_Bhaya_Projects\Anvidha_full_final_project\Anvidha.Application\obj\Debug\net8.0\ref\Anvidha.Application.dll
